@@ -1,0 +1,16 @@
+
+import "./Product.css"
+import Price from "./Price";
+function Product({title}) {
+let oldPrice=["12,495","11,990","1599","599"];
+let newPrice=["8,495","7,990","899","299"];
+      return (
+            <div className="Product">
+            <h4>{title}</h4>
+            <p>Description</p>
+            <Price oldPrice={oldPrice[idx]} newPrice={newPrice}/>
+            </div>
+      );
+}
+
+export default Product;
